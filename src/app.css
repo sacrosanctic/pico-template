@@ -1,3 +1,7 @@
+@layer base {
+	@import '@picocss/pico/css/pico.classless.conditional.cyan.min.css';
+}
+
 @import 'tailwindcss';
 @plugin '@tailwindcss/forms';
 @plugin '@tailwindcss/typography';
